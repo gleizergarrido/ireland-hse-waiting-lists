@@ -11,8 +11,8 @@ framework for Irish public sector data analysis.
 
 ## Live dashboard
 
-> **[Launch the dashboard →](https://share.streamlit.io)**  
-> *(replace this link after deploying to Streamlit Community Cloud)*
+> **[Launch the dashboard →](https://ireland-hse-waiting-lists.streamlit.app)**  
+
 
 ---
 
